@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Packs de Medicamentos MINSAL</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        .last-updated { color: #7f8c8d; font-style: italic; }
+    </style>
+</head>
+<body>
+    <h1>Política de Privacidad</h1>
+    <p class="last-updated">Última actualización: 29 de Octubre, 2024</p>
+
+    <h2>📋 Resumen</h2>
+    <p>La extensión "Packs de Medicamentos MINSAL" está diseñada con un compromiso fundamental: <strong>su privacidad es lo primero</strong>. No recopilamos, almacenamos ni compartimos sus datos personales.</p>
+
+    <h2>🔍 Información que NO Recopilamos</h2>
+    <ul>
+        <li>❌ <strong>No recopilamos información personal</strong> (nombre, email, RUT, etc.)</li>
+        <li>❌ <strong>No accedemos a datos de pacientes</strong> ni información médica sensible</li>
+        <li>❌ <strong>No rastreamos su actividad de navegación</strong> en otros sitios</li>
+        <li>❌ <strong>No utilizamos cookies ni tecnologías de seguimiento</strong></li>
+        <li>❌ <strong>No compartimos datos con terceros</strong></li>
+    </ul>
+
+    <h2>💾 Información que Almacenamos Localmente</h2>
+    <ul>
+        <li>✅ <strong>Packs de medicamentos</strong> que usted crea voluntariamente</li>
+        <li>✅ <strong>Nombres de packs</strong> y configuraciones de dosificación</li>
+        <li>✅ <strong>Toda la información se almacena localmente</strong> en su dispositivo</li>
+    </ul>
+
+    <h2>🌐 Permisos de la Extensión</h2>
+    <p><strong>activeTab:</strong> Solo accede a la pestaña activa cuando usted hace clic en la extensión</p>
+    <p><strong>prescripcion-receta.minsal.cl:</strong> Acceso exclusivo al sistema MINSAL para funcionamiento de la extensión</p>
+    <p><strong>storage:</strong> Almacenamiento local de sus packs en su dispositivo</p>
+    <p><strong>scripting:</strong> Automatización de interacciones con la interfaz MINSAL</p>
+
+    <h2>🛡️ Seguridad de Datos</h2>
+    <ul>
+        <li>🔒 <strong>Todos los datos permanecen en su dispositivo</strong></li>
+        <li>🔒 <strong>No hay transmisión de datos a servidores externos</strong></li>
+        <li>🔒 <strong>Puede eliminar todos los datos desinstalando la extensión</strong></li>
+    </ul>
+
+    <h2>📞 Contacto</h2>
+    <p>Si tiene preguntas sobre esta política de privacidad, puede contactarnos en: <strong>[TU_EMAIL_AQUI]</strong></p>
+
+    <h2>⚖️ Cambios en esta Política</h2>
+    <p>Notificaremos cualquier cambio en esta política de privacidad actualizando esta página.</p>
+
+    <hr>
+    <p><em>Esta extensión está diseñada para ayudar a profesionales de la salud a optimizar su tiempo, respetando siempre su privacidad y la confidencialidad de los datos.</em></p>
+</body>
+</html>
